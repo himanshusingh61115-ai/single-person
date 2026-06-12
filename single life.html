@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Single Life is Best Life</title>
+    <style>
+        /* Modern Reset & Dark Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #121212; /* Deep Dark Background */
+            color: #e0e0e0; /* Light text for readability */
+            line-height: 1.6;
+        }
+
+        /* Hero Section */
+        header {
+            background: linear-gradient(135deg, #4a00e0 0%, #8e2de2 100%);
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-size: 1.3rem;
+            max-width: 600px;
+            margin: 0 auto;
+            opacity: 0.9;
+        }
+
+        /* Main Container */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        /* Intro Quote */
+        .intro-quote {
+            text-align: center;
+            font-size: 1.4rem;
+            font-style: italic;
+            color: #b3b3b3;
+            margin-bottom: 50px;
+            padding: 0 10px;
+        }
+
+        /* Core Perks Grid */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .card {
+            background: #1e1e1e; /* Darker card background */
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+            transition: transform 0.3s ease, border 0.3s ease;
+            border: 1px solid #2d2d2d;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #8e2de2;
+        }
+
+        .card h3 {
+            color: #bb86fc; /* Bright neon accent for headings */
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+        }
+
+        .card p {
+            color: #b3b3b3;
+        }
+
+        /* Hindi Quotes Section */
+        .hindi-quotes-section {
+            background: #1e1e1e;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+            margin-bottom: 60px;
+            border-left: 5px solid #8e2de2;
+            border-top: 1px solid #2d2d2d;
+            border-right: 1px solid #2d2d2d;
+            border-bottom: 1px solid #2d2d2d;
+        }
+
+        .hindi-quotes-section h2 {
+            color: #bb86fc;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .quote-box {
+            margin-bottom: 25px;
+            padding-bottom: 20px;
+            border-bottom: 1px dashed #333;
+        }
+
+        .quote-box:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+
+        .quote-hindi {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #ffffff;
+            margin-bottom: 8px;
+        }
+
+        .quote-translation {
+            font-size: 1rem;
+            color: #a0a0a0;
+            font-style: italic;
+        }
+
+        /* Gender Perspectives Section */
+        .perspectives {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .side {
+            flex: 1;
+            min-width: 300px;
+            background: #1e1e1e;
+            padding: 40px;
+            border-radius: 10px;
+            border-top: 5px solid #03dac6; /* Cyan accent for men */
+            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+            border-left: 1px solid #2d2d2d;
+            border-right: 1px solid #2d2d2d;
+            border-bottom: 1px solid #2d2d2d;
+        }
+
+        .side.women {
+            border-top-color: #ff79c6; /* Pink accent for women */
+        }
+
+        .side h2 {
+            margin-bottom: 15px;
+            color: #ffffff;
+        }
+
+        .side ul {
+            list-style-type: none;
+        }
+
+        .side ul li {
+            margin-bottom: 15px;
+            position: relative;
+            padding-left: 25px;
+            color: #b3b3b3;
+        }
+
+        .side ul li strong {
+            color: #ffffff;
+        }
+
+        .side ul li::before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #03dac6;
+            font-weight: bold;
+        }
+
+        .side.women ul li::before {
+            color: #ff79c6;
+        }
+
+        /* Action/Footer Note */
+        .cta {
+            text-align: center;
+            background: #1e1e1e;
+            padding: 40px;
+            border-radius: 10px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+            border: 1px solid #2d2d2d;
+        }
+
+        .cta h2 {
+            margin-bottom: 15px;
+            color: #bb86fc;
+        }
+
+        .cta p {
+            color: #b3b3b3;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            margin-top: 40px;
+            color: #666;
+            font-size: 0.9rem;
+            border-top: 1px solid #2d2d2d;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Header -->
+    <header>
+        <h1>Single Life is Best Life</h1>
+        <p>Embracing the freedom to grow, explore, and design your destiny exactly the way you want.</p>
+    </header>
+
+    <div class="container">
+        
+        <!-- Opening Statement -->
+        <p class="intro-quote">
+            "Being single isn't a status of waiting for someone. It’s a season of becoming who you are meant to be."
+        </p>
+
+        <!-- The Universal Benefits -->
+        <div class="grid">
+            <div class="card">
+                <h3>Absolute Freedom</h3>
+                <p>Your time is completely yours. Sleep in, travel spontaneously, change careers, or pick up a new hobby without needing to compromise or clear it with anyone else.</p>
+            </div>
+            <div class="card">
+                <h3>Inner Peace</h3>
+                <p>Zero relationship drama, no mixed signals, and no exhausting arguments. Your home is your sanctuary, tailored exactly to your comfort and peace of mind.</p>
+            </div>
+            <div class="card">
+                <h3>Financial Control</h3>
+                <p>Every dollar or rupee you earn goes exactly where you want it to. Invest in yourself, splurge on your passions, or save aggressively for your personal future goals.</p>
+            </div>
+        </div>
+
+        <!-- Hindi Quotes Section -->
+        <div class="hindi-quotes-section">
+            <h2>दिल की बात (Thoughts on Freedom)</h2>
+            
+            <div class="quote-box">
+                <p class="quote-hindi">"अकेले चलना सीख लो, क्योंकि सहारा कितना भी सच्चा हो, एक दिन छोड़ ही जाता है।"</p>
+                <p class="quote-translation">(Learn to walk alone, because no matter how true the support is, it leaves one day.)</p>
+            </div>
+
+            <div class="quote-box">
+                <p class="quote-hindi">"खुद से प्यार करना सीखो, क्योंकि आपके साथ पूरी जिंदगी सिर्फ आप ही रहने वाले हैं।"</p>
+                <p class="quote-translation">(Learn to love yourself first, because you are the only one who stays with you for life.)</p>
+            </div>
+
+            <div class="quote-box">
+                <p class="quote-hindi">"सिंगल होना कोई कमी नहीं है, यह तो खुद को बेहतर बनाने का एक बेहतरीन मौका है।"</p>
+                <p class="quote-translation">(Being single isn't a lack of anything; it's a golden opportunity to upgrade yourself.)</p>
+            </div>
+
+            <div class="quote-box">
+                <p class="quote-hindi">"सुकून ढूंढना है तो खुद में ढूंढो, दूसरों में ढूंढोगे तो सिर्फ शर्तें मिलेंगी।"</p>
+                <p class="quote-translation">(If you want peace, find it within yourself. If you look for it in others, you will only find conditions.)</p>
+            </div>
+        </div>
+
+        <!-- Tailored Perspectives -->
+        <div class="perspectives">
+            <!-- For Men -->
+            <div class="side">
+                <h2>The Modern Man</h2>
+                <p style="margin-bottom: 20px; color: #a0a0a0;">Focusing energy inward to build a solid foundation.</p>
+                <ul>
+                    <li><strong>Career & Ambition:</strong> Put in those extra hours or start that risky business venture with 100% focus.</li>
+                    <li><strong>True Brotherhood:</strong> Maintain deep, uninterrupted friendships and build a reliable network.</li>
+                    <li><strong>Self-Mastery:</strong> Hit the gym, learn to cook, read more, and master your mental and physical health.</li>
+                </ul>
+            </div>
+
+            <!-- For Women -->
+            <div class="side women">
+                <h2>The Modern Woman</h2>
+                <p style="margin-bottom: 20px; color: #a0a0a0;">Unapologetically prioritizing self-love and independence.</p>
+                <ul>
+                    <li><strong>Self-Reliance:</strong> Creating your own financial security and building a life you love entirely on your own terms.</li>
+                    <li><strong>No Compromise:</strong> Never lowering your standards or dimming your light to make someone else feel comfortable.</li>
+                    <li><strong>Deep Connections:</strong> Cultivating meaningful bonds with friends, family, and most importantly, yourself.</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Conclusion Card -->
+        <div class="cta">
+            <h2>Enjoy the Journey</h2>
+            <p>Whether it is a temporary phase or a lifelong choice, living single is a power move. It is an opportunity to fall in love with your own life first.</p>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Single Life is Best Life. Made with focus and freedom.</p>
+    </footer>
+
+</body>
+</html>
